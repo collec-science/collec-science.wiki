@@ -10,6 +10,8 @@ Collec can be deployed anywhere in order to manage your sample collections as yo
 <tr><td>siza.univ-lr.fr</td><td>zaalpes</td></tr>
 <tr><td>siza.univ-lr.fr</td><td>inra_magneraud</td></tr>
 <tr><td>siza.univ-lr.fr</td><td>inra_stlaurent</td></tr>
+<tr><td>irstea.fr</td><td>eabxlab</td></tr>
+<tr><td>irstea.fr</td><td>eabxseurin</td></tr>
 </table>
 
 
