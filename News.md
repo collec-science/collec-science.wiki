@@ -1,0 +1,108 @@
+Version 1.0.6 du 03/03/2017
+---------------------------
+Mise à jour de la base de données nécessaire (script install/col_alter_1.0.5-1.0.6.sql)
+### Corrections d'anomalies :
+- la modification des sous-échantillonnages ne fonctionnait pas
+- plusieurs anomalies empêchaient le changement d'un mot de passe par l'utilisateur. Après modification, l'écran était vierge.
+- en import de masse, si le champ container_parent_id était renseigné, et qu'aucun container n'était indiqué, le mouvement n'était pas généré
+- le programme permettant la lecture des scans supprime les espaces potentiellement rajoutés par la douchette avant le libellé lu
+- la colonne storage/range a été renommée en storage/storage_location
+
+### Nouvelles fonctionnalités et améliorations :
+- dans le tableau des échantillons, l'échantillon parent est maintenant affiché
+- le tableau des échantillons peut maintenant être exporté dans divers formats
+- il est maintenant possible d'indiquer l'identifiant de la base de données d'origine d'un échantillon. Cela permet de scanner une étiquette générée par une autre implémentation de l'application, pour faciliter les échanges. Champ rajouté : sample/dbuid_origin, format attendu : db:uid
+- dans le détail d'un échantillon ou d'un container, l'utilisateur a maintenant accès simultanément à la saisie des mouvements d'entrée ou de sortie (auparavant, seule l'opération inverse était possible)
+- en saisie d'un mouvement d'entrée depuis le détail d'un objet, le nom du container est affiché si son uid est saisi manuellement
+
+Version 1.0.5a du 08/02/2017
+----------------------------
+Correction d'un bug empêchant la suppression d'un container
+
+Version 1.0.5 du 02/02/2017
+---------------------------
+Mise à jour de la base de données nécessaire (script install/col_alter_1.0.4-1.0.5.sql)
+### Correction d'anomalies :
+- lors de l'attribution des droits de gestion aux projets, les groupes LDAP ou hérités n'étaient pas correctement traités
+- en entrée rapide d'échantillons, le container n'était pas correctement relu après le premier mouvement. En cas d'erreur de code, l'uid n'était pas correctement effacé
+- le modèle d'étiquettes n'était pas supprimé après génération dans le dossier temporaire, ce qui interdisait les phases de mise au point
+
+### Améliorations :
+- rajout d'une table des zones de prélèvement : il est maintenant possible de rattacher un échantillon à une zone géographique définie préalablement (utilisable en recherche d'échantillons)
+- il est maintenant possible de scanner des codes-barres qui contiennent des identifiants métiers, et qui n'ont pas été générés par l'application (soit code barre 1D avec l'identifiant, soit qrcode avec l'identifiant ou une adresse http)
+- l'export csv (pour générer les étiquettes avec un logiciel tiers) comprend maintenant les coordonnées xy
+
+### Documentation :
+- rajout de la procédure d'installation de PHP7 avec Debian 8
+
+Version 1.0.4 du 18/01/2017
+---------------------------
+Mise à jour de la base de données nécessaire (script install/col_alter_1.0-1.0.4.sql)
+### Corrections d'anomalies :
+- la lecture d'un QRCODE à partir d'une caméra ne fonctionnait pas si l'appareil utilisé ne disposait pas d'une caméra arrière (caméra d'environnement)
+- la sélection du type de container ne fonctionnait pas s'il n'y en avait qu'un dans une famille de containers
+- la recherche de containers ne fonctionnait pas en saisie d'un mouvement
+- en saisie d'un échantillon, le type de container n'était pas assez explicite
+
+### Améliorations :
+- la date du dernier mouvement des objets est affichée dans les listes
+- la date de création des objets a été passée en date/heure
+- il est maintenant possible d'intégrer la position gps d'un objet dans une étiquette ou dans le QRCODE
+- il est maintenant possible d'intégrer la date de création d'un objet dans une étiquette ou dans le QRCODE
+- en modification d'un objet, la carte est maintenant affichée, et il est possible de positionner l'emplacement de l'objet en cliquant dessus
+- en modification d'un objet, il est possible de positionner l'objet à partir de la position estimée du terminal (soit en utilisant les coordonnées GPS pour les smartphones ou tablettes, soit l'emplacement calculé à partir du réseau informatique)
+
+### Paramétrage :
+- 3 nouveaux paramètres peuvent être définis, qui concernent le pré-positionnement de la carte quand aucune coordonnée n'a été rentrée : $mapDefaultX et $mapDefaultY centrent la carte sur le point indiqué, $mapDefaultZoom est le facteur de zoom par défaut
+
+### Documentation :
+- le manuel d'installation et de configuration contient une nouvelle annexe qui explique comment mettre en place la synchronisation de deux serveurs postgresql, pour éviter de perdre des informations
+- une nouvelle section a été rédigée, pour expliquer les opérations à réaliser lors d'une mise à jour du logiciel
+
+Version 1.0.3 du 08/12/2016
+---------------------------
+### Corrections :
+- script de génération des tables : la table project_group était mal nommée
+- fichier param.inc.php.dist : les schémas pour la connexion à la base de données principale étaient incomplets (variable $BDD_schema)
+
+Version 1.0.2 du 02/12/2016
+---------------------------
+### Documentation : 
+- correction des paramètres à indiquer pour une bonne gestion du multi-bases (accès au fichier param.ini) 
+- ajout de la configuration pour une identification en mode HEADER
+
+### Améliorations :
+- le titre de l'onglet est maintenant configuré à partir du titre donné à l'application dans les variables (fonction nécessaire pour le multi-bases)
+- ajout de la possibilité de connexion en mode HEADER (login transmis dans une variable d'entête HTML par un serveur proxy d'identification, comme LemonLdap, par exemple)
+
+### Corrections :
+- il est maintenant possible de déclarer plusieurs fois le même groupe LDAP pour lui donner des droits différents
+
+Version 1.0.1 du 24/11/2016
+---------------------------
+### Améliorations :
+- affichage de la dernière connexion de l'utilisateur
+- ajout d'un contrôle sur la durée absolue de la session
+- ajout de logs dans syslog pour la connexion et la déconnexion
+
+### Corrections :
+- ajout de l'enregistrement des logs lors de la reconnexion par token
+- correction d'un bug d'affichage du menu en mode production
+- le lien vers les réservations ne fonctionnait pas dans le détail d'un conteneur ou d'un échantillon
+
+### Divers :
+- remplacement de la version de Smarty par la 3.1.30
+
+Version 1.0 du 25/10/2016
+-------------------------
+Première version de production
+Fonctionnalités intégrées :
+- saisie des objets (containers, échantillons)
+- création des mouvements avec motif de sortie du stock si nécessaire
+- réservation d'un objet
+- création d'un échantillon issu d'un autre échantillon (pièces extraites, p. e.)
+- gestion de sous-échantillons : entrée, sortie de sous-échantillons d'un échantillon
+- ajout de pièces jointes à un objet (photos p.e.), affichage de la photo la plus récente dans la liste des objets
+- import de masse
+- génération des étiquettes intégrant un QRCODE, scan à partir d'une douchette ou d'un terminal de type tablette ou smartphone et génération rapide d'un mouvement d'entrée ou de sortie 
+- génération en masse des mouvements d'entrée ou de sortie (scan par douchette en mode différé)
