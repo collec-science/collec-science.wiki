@@ -1,3 +1,23 @@
+# 2017-05-12: hotfix-1.0.7a
+Modified files:
+* display/templates/gestion/sampleListDetail.tpl
+* modules/classes/object.class.php
+
+Correction of bugs:
+* when generating labels, they were no sorted
+* if the sample was issued from another database, the array was not sorted by numeric uid, uid was recognized as text. This origin UID is now in the column "others identifiers".
+
+# 2017-05-10: release 1.0.7
+Correction of bugs:
+* during global import, containers status and samples status are mandatory, but this was not indicated
+* from container detail, sample list was incomplete (some fields were not filled)
+* during label creation, if a field was not specified to be in the QRcode, it was not usable in the label
+
+New features:
+* It's now possible to create a new sample or container without execute a first research
+* labels: it's possible to print the conservation product (column storage_product)
+* print label: it's now possible to use another model rather than the one defined by default
+
 # 2017-04-03: hotfix 1.0.6a
 In creation of a movement from the display of an object, containers were not displayed when types were selected. File changed: modules/gestion/container.php
 
