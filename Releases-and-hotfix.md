@@ -1,3 +1,16 @@
+# 2017-06-02: release-1.0.8
+Database update is mandatory.
+
+Correction of bugs:
+* when an operation type was modified, the previous assigned protocol was not correctly displayed
+* in the table "list of operations", the list was not correctly sorted
+* after a sample or a container were deleted, parameters in searching boxes were modified
+* if a selection option was used in the searching boxes, the request was very long time to execute
+
+News features:
+* when the software starts, the version of the database is checked now
+* a database generation script is now available for news installations
+
 # 2017-05-12: hotfix-1.0.7a
 Modified files:
 * display/templates/gestion/sampleListDetail.tpl
