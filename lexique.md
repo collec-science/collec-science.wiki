@@ -17,3 +17,5 @@ container : tout objet qui peut en contenir un autre. À ne pas confondre avec l
 lieu de prélèvement : lieu où a été prélevé l'échantillon
 
 latitude et longitude d'un échantillon : lieu où est stocké l'échantillon
+
+type d’événements : événement qui peut survenir sur un échantillon ou sur un container. L'événement peut être extérieur (par exemple container cassé), volontaire (par exemple analyse) ou involontaire (par exemple échantillon perdu)
