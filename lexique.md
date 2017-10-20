@@ -18,4 +18,6 @@ lieu de prélèvement : lieu où a été prélevé l'échantillon
 
 latitude et longitude d'un échantillon : lieu où est stocké l'échantillon
 
+latitude et longitude d'un container : pour un local, un bâtiment, un site, etc., coordonnées WGS84 sous forme décimale
+
 type d’événements : événement qui peut survenir sur un échantillon ou sur un container. L'événement peut être extérieur (par exemple container cassé), volontaire (par exemple analyse) ou involontaire (par exemple échantillon perdu)
