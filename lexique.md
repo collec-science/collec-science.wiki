@@ -1,4 +1,4 @@
-**échantillon dérivé ** : échantillon créé à partir d'un autre, de même type ou non, identifié de manière autonome. Autrement dit : échantillon fils d'un autre. Exemple : une section de carotte est dérivée de la demi-carotte X, qui dérive elle-même de la carotte entière. 
+**échantillon dérivé** : échantillon créé à partir d'un autre, de même type ou non, identifié de manière autonome. Autrement dit : échantillon fils d'un autre. Exemple : une section de carotte est dérivée de la demi-carotte X, qui dérive elle-même de la carotte entière. 
 
 **sous-échantillon** : partie d'un échantillon non identifiable individuellement (prélèvement de x matière, une écaille parmi 10 identiques). En chimie, peut être assimilé à l’aliquote.
 
