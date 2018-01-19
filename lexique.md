@@ -1,4 +1,4 @@
-**échantillon dérivé** : échantillon créé à partir d'un autre, de même type ou non, identifié de manière autonome. Autrement dit : échantillon fils d'un autre. Exemple : une section de carotte est dérivée de la demi-carotte X, qui dérive elle-même de la carotte entière. 
+**échantillon dérivé**: échantillon créé à partir d'un autre, de même type ou non, identifié de manière autonome. Autrement dit : échantillon fils d'un autre. Exemple : une section de carotte est dérivée de la demi-carotte X, qui dérive elle-même de la carotte entière. 
 
 **sous-échantillon** : partie d'un échantillon non identifiable individuellement (prélèvement de x matière, une écaille parmi 10 identiques). En chimie, peut être assimilé à l’aliquote.
 
@@ -16,7 +16,7 @@ type d'identifiant ou identifiant secondaire : il est possible de rattacher dive
 
 **lieu de prélèvement** : lieu où a été prélevé l'échantillon. Autre nom (suggestion) : **site**. Le site est en fait en général une façon de regrouper les échantillons vis à vis d'une organisation spatiale de la collecte. Cette notion n'a pas besoin d'un géoréférencement précis, mais est essentielle car elle codifie généralement le nom de l'échantillon et comment le chercheur recherche/regroupe ses échantillons. 
 
-**latitude et longitude d'un échantillon** : lieu où est stocké l'échantillon. En fait, le Point géographique associé à l'échantillon. Il peut être édité en cliquant dans la carte ou sur le lien "Repérez votre position !". Cette action, *si réalisée sur le terrain*, déclenchera l'enregistrement du lieu de création/collecte de l'échantillon.
+**latitude et longitude d'un échantillon** : lieu où est prélevé l'échantillon. En fait, le Point géographique associé à l'échantillon. Il peut être édité en cliquant dans la carte ou sur le lien "Repérez votre position !". Cette action, *si réalisée sur le terrain*, déclenchera l'enregistrement du lieu de création/collecte de l'échantillon.
 
 **latitude et longitude d'un container** : pour un local, un bâtiment, un site, etc., coordonnées WGS84 sous forme décimale
 
