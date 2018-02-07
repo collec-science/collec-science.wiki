@@ -1,5 +1,7 @@
 **base de données** et **UID d'origine** : en saisie d'un échantillon, si celui-ci a été créé dans une autre base de données, il est possible d'indiquer le code de la base de données initiale suivi de l'identifiant attribué. Ce code sera alors utilisé lors des recherches, ce qui permet de conserver les étiquettes apposées initialement.
 
+**condition de stockage** : traitement fait sur l'échantillon avant de le stocker (broyé, non traité, ..).
+ 
 **container** : tout objet qui peut en contenir un autre. À ne pas confondre avec les échantillons dérivés ou les sous-échantillons.
 
 **échantillon dérivé**: échantillon créé à partir d'un autre, de même type ou non, identifié de manière autonome. Autrement dit : échantillon fils d'un autre. Exemple : une section de carotte est dérivée de la demi-carotte X, qui dérive elle-même de la carotte entière. 
