@@ -6,11 +6,15 @@
 
 **famille de containers** : grande catégorie de containers, pour faciliter la recherche (salle, site, caisse, bidon...)
 
-**latitude et longitude d'un échantillon** : lieu où est prélevé l'échantillon. En fait, le Point géographique associé à l'échantillon. Il peut être édité en cliquant dans la carte ou sur le lien "Repérez votre position !". Cette action, *si réalisée sur le terrain*, déclenchera l'enregistrement du lieu de création/collecte de l'échantillon.
-
 **latitude et longitude d'un container** : pour un local, un bâtiment, un site, etc., coordonnées WGS84 sous forme décimale
 
+**latitude et longitude d'un échantillon** : lieu où est prélevé l'échantillon. En fait, le Point géographique associé à l'échantillon. Il peut être édité en cliquant dans la carte ou sur le lien "Repérez votre position !". Cette action, *si réalisée sur le terrain*, déclenchera l'enregistrement du lieu de création/collecte de l'échantillon.
+
 **lieu de prélèvement** : lieu où a été prélevé l'échantillon. Autre nom (suggestion) : **site**. Le site est en fait en général une façon de regrouper les échantillons vis à vis d'une organisation spatiale de la collecte. Cette notion n'a pas besoin d'un géoréférencement précis, mais est essentielle car elle codifie généralement le nom de l'échantillon et comment le chercheur recherche/regroupe ses échantillons. 
+
+**opération** : opération faite pour obtenir l’échantillon
+
+**protocole** : protocole utilisé pour collecter les données
 
 **projet** : ou collection thématique d'échantillons (comme les carottes géologiques, ou les stalagmites, ou les insectes, ou les micro-mammifères, ou les escargots, ou les fèces de chauve-souris...). C'est par projet qu'on entend regrouper les personnes habilitées à renseigner, collecter et modifier des échantillons. Si tout membre de l'unité de recherche peut consulter ce qui existe dans le stock, seuls les personnels d'un projet devraient être habilités à enregistrer des informations dans la base de données. Enfin, pour des questions de confidentialité et d'informations potentiellement sensibles, celles non liées au stockage proprement dit (les données métier ou métadonnées) ne doivent pouvoir être lues que par les personnes autorisées. 
 La notion de _projet _ doit donc être comprise au sens de _collection homogène dans sa thématique et les personnes qui contribuent à sa constitution_. Par exemple, le suivi d'abondance d'insectes par des écologues, ou les prélèvements de carottes sédimentaires par des géologues dans un même laboratoire font l'objet de deux projets distincts. Plusieurs contrats de recherche peuvent financer la collecte des échantillons d'insectes, mais si les contributeurs sont identiques, et même si le protocole de collecte peut varier au fil des années, cela reste le même projet, au sens Collec-Science, en terme de droits d'accès. Les membres des groupes, une fois rattachés à un projet, récupèrent les droits de modification ou de consultation des métadonnées des échantillons correspondants.
