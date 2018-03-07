@@ -2,7 +2,7 @@
 
 **condition de stockage** : traitement fait sur l'échantillon avant de le stocker (broyé, non traité, ..).
  
-**container** : tout objet qui peut en contenir un autre. À ne pas confondre avec les échantillons dérivés ou les sous-échantillons.
+**conteneur** ou **container** : tout objet qui peut en contenir un autre. À ne pas confondre avec les échantillons dérivés ou les sous-échantillons.
 
 **échantillon dérivé**: échantillon créé à partir d'un autre, de même type ou non, identifié de manière autonome. Autrement dit : échantillon fils d'un autre. Exemple : une section de carotte est dérivée de la demi-carotte X, qui dérive elle-même de la carotte entière. 
 
@@ -17,6 +17,8 @@
 **méta-données** :
 
 **opération** : opération faite pour prélever l’échantillon (???).
+
+**produit utilisé** : produit utilisé pour conserver l'échantillon (par exemple éthanol) 
 
 **projet** : ou collection thématique d'échantillons (comme les carottes géologiques, ou les stalagmites, ou les insectes, ou les micro-mammifères, ou les escargots, ou les fèces de chauve-souris...). C'est par projet qu'on entend regrouper les personnes habilitées à renseigner, collecter et modifier des échantillons. Si tout membre de l'unité de recherche peut consulter ce qui existe dans le stock, seuls les personnels d'un projet devraient être habilités à enregistrer des informations dans la base de données. Enfin, pour des questions de confidentialité et d'informations potentiellement sensibles, celles non liées au stockage proprement dit (les données métier ou métadonnées) ne doivent pouvoir être lues que par les personnes autorisées. 
 La notion de _projet _ doit donc être comprise au sens de _collection homogène dans sa thématique et les personnes qui contribuent à sa constitution_. Par exemple, le suivi d'abondance d'insectes par des écologues, ou les prélèvements de carottes sédimentaires par des géologues dans un même laboratoire font l'objet de deux projets distincts. Plusieurs contrats de recherche peuvent financer la collecte des échantillons d'insectes, mais si les contributeurs sont identiques, et même si le protocole de collecte peut varier au fil des années, cela reste le même projet, au sens Collec-Science, en terme de droits d'accès. Les membres des groupes, une fois rattachés à un projet, récupèrent les droits de modification ou de consultation des métadonnées des échantillons correspondants.
