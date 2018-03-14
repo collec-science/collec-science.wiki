@@ -14,7 +14,7 @@
 
 **lieu de prélèvement** : lieu où a été prélevé l'échantillon. Autre nom (suggestion) : **site**. Le site est en fait en général une façon de regrouper les échantillons vis à vis d'une organisation spatiale de la collecte. Cette notion n'a pas besoin d'un géo-référencement précis, mais est essentielle car elle codifie généralement le nom de l'échantillon et comment le chercheur recherche/regroupe ses échantillons. 
 
-**méta-données** :
+**méta-données** : des éléments (comme le nom des récolteurs, taxons, ...) que l'on souhaite ajouter à chaque échantillon d'une collection
 
 **opération** : opération faite pour prélever l’échantillon (???).
 
