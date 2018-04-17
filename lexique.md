@@ -1,5 +1,7 @@
 **base de données** et **UID d'origine** : en saisie d'un échantillon, si celui-ci a été créé dans une autre base de données, il est possible d'indiquer le code de la base de données initiale suivi de l'identifiant attribué. Ce code sera alors utilisé lors des recherches, ce qui permet de conserver les étiquettes apposées initialement.
 
+**collection** : une collection est un ensemble cohérent d'échantillons se rapportant à un sujet particulier. Les droits d'accès aux échantillons sont gérés par collection. Il est également possible de leur rattacher des lieux de prélèvement.
+
 **condition de stockage** : traitement fait sur l'échantillon avant de le stocker (broyé, non traité, ..).
  
 **conteneur** ou **container** : tout objet qui peut en contenir un autre. À ne pas confondre avec les échantillons dérivés ou les sous-échantillons.
@@ -19,8 +21,6 @@
 **opération** : Une opération peut être décrite comme une action modifiant l'état d'un échantillon. Dans le cadre de CS, elle aboutit à la création d'un nouvel échantillon dérivé du précédent.
 
 **produit utilisé** : produit utilisé pour conserver l'échantillon (par exemple éthanol). Appelé parfois "produit de stockage" dans la documentation.
-
-**collection** : une collection est un ensemble cohérent d'échantillons se rapportant à un sujet particulier. Les droits d'accès aux échantillons sont gérés par collection. Il est également possible de leur rattacher des lieux de prélèvement.
 
 **protocole** : protocole utilisé pour collecter les données. Un protocole est une suite d'opérations qui concourent à produire (voire à conserver) des échantillons utilisables pour la recherche. Il s'agit en principe d'un document qui décrit les différentes étapes que suit un prélèvement.
 
