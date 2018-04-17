@@ -2,7 +2,7 @@
 
 **collection** : une collection est un ensemble cohérent d'échantillons se rapportant à un sujet particulier. Les droits d'accès aux échantillons sont gérés par collection. Il est également possible de leur rattacher des lieux de prélèvement.
 
-**condition de stockage** : traitement fait sur l'échantillon avant de le stocker (broyé, non traité, ..).
+**condition de stockage** : caractéristiques principales du mode de conservation (froid, atmosphère contrôlée, lyophilisation, etc.). Peut également être utilisé pour décrire le traitement préalable de l'échantillon en vue de sa conservation.
  
 **conteneur** ou **container** : tout objet qui peut en contenir un autre. À ne pas confondre avec les échantillons dérivés ou les sous-échantillons.
 
