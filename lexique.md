@@ -8,7 +8,7 @@
 
 **échantillon dérivé** : échantillon créé à partir d'un autre, de même type ou non, identifié de manière autonome. Autrement dit, échantillon fils d'un autre. Par exemple, une section de carotte est dérivée de la demi-carotte X, qui dérive elle-même de la carotte entière.
 
-**Échantillon vidé de tout contenu** : statut d'un échantillon. Échantillon dont on a utilisé la totalité. Par exemple une carotte d'un mètre, 10 prélèvements de 10 cm, il ne reste plus rien de l'échantillon.
+**échantillon vidé de tout contenu** : statut d'un échantillon. Échantillon dont on a utilisé la totalité. Par exemple une carotte d'un mètre, 10 prélèvements de 10 cm, il ne reste plus rien de l'échantillon.
 
 **famille de containers** : grande catégorie de containers, pour faciliter la recherche (salle, site, caisse, bidon...).
 
