@@ -20,7 +20,7 @@
 
 **méta-données** : des éléments (comme le nom des récolteurs, taxons, ...) que l'on souhaite ajouter à chaque échantillon d'une collection
 
-**opération** : Une opération peut être décrite comme une action modifiant l'état d'un échantillon. Dans le cadre de CS, elle aboutit à la création d'un nouvel échantillon dérivé du précédent.
+**opération** : Une opération peut être décrite comme une action modifiant l'état d'un échantillon. Elle aboutit à la création d'un nouvel échantillon dérivé du précédent.
 
 **produit utilisé** : produit utilisé pour conserver l'échantillon (par exemple éthanol). Appelé parfois "produit de stockage" dans la documentation.
 
