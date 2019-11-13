@@ -26,7 +26,7 @@
 
 **protocole** : protocole utilisé pour collecter les données. Un protocole est une suite d'opérations qui concourent à produire (voire à conserver) des échantillons utilisables pour la recherche. Il s'agit en principe d'un document qui décrit les différentes étapes que suit un prélèvement.
 
-**référent** :  responsable de l'échantillon et/ou du contenant. En général, le référent d'un contenant n'est renseigné que pour les pièces utilisées pour le stockage (c'est la personne qui dit où ranger les échantillons) ou les matériels techniques susceptibles de tomber en panne (par exemple le frigo)
+**référent** :  responsable d'une collection et/ou de l'échantillon et/ou du contenant. En général, le référent d'un contenant n'est renseigné que pour les pièces utilisées pour le stockage (c'est la personne qui dit où ranger les échantillons) ou les matériels techniques susceptibles de tomber en panne (par exemple le frigo)
 
 **sous-échantillon** : partie d'un échantillon non identifiable individuellement (prélèvement de x matière, une écaille parmi 10 identiques). En chimie, peut être assimilé à l’aliquote.
 
