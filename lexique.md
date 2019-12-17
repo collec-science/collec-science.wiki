@@ -16,7 +16,7 @@
 
 **latitude et longitude d'un échantillon** : lieu où est prélevé l'échantillon. En fait, le point géographique associé à l'échantillon. Il peut être édité en cliquant dans la carte ou sur le lien "Repérez votre position !". Cette action, *si elle est réalisée sur le terrain*, déclenchera l'enregistrement du lieu de création/collecte de l'échantillon.
 
-**lieu (ou site) de prélèvement** : lieu ou site où a été prélevé l'échantillon. Le site est en fait en général une façon de regrouper les échantillons vis à vis d'une organisation spatiale de la collecte. Cette notion n'a pas forcément besoin d'un géo-référencement précis, mais peut servir à codifier le nom de l'échantillon et peut aider le chercheur à définir comment il recherche/regroupe ses échantillons.
+**lieu (ou site) de prélèvement** : lieu ou site où a été prélevé l'échantillon. Le site est en fait en général une façon de regrouper les échantillons vis à vis d'une organisation spatiale de la collecte. Cette notion n'a pas forcément besoin d'un géo-référencement précis, mais peut servir à codifier le nom de l'échantillon et peut aider le chercheur à définir comment il recherche/regroupe ses échantillons. Quand on sélectionne un lieu de prélèvement pour que la longitude et la latitude soient mises à jour au niveau de la fiche "échantillon", il faut que la longitude et la latitude soient vides auparavant.
 
 **méta-données** : des éléments (comme le nom des récolteurs, taxons, ...) que l'on souhaite ajouter à chaque échantillon d'une collection
 
