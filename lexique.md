@@ -38,7 +38,7 @@ test
 
 **type d’événements** : événement qui peut survenir sur un échantillon ou sur un conteneur. L'événement peut être extérieur (par exemple conteneur cassé), volontaire (par exemple analyse) ou involontaire (par exemple échantillon perdu). 
 
-**type de fichiers importables** : défini les types de fichiers que l'on peut importer dans les différents menus du logiciel. **Mettre un URL pour connaitre les types mimes normalisés à utiliser**
+**type de fichiers importables** : défini les types de fichiers que l'on peut importer dans les différents menus du logiciel. Pour en savoir plus sur les types MIME, consulter https://developer.mozilla.org/fr/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types
 
 **type d'identifiant ou identifiant secondaire** : il est possible de rattacher divers identifiants à un objet, par exemple des codes internationaux. Les types d'identifiant permettent de les décrire. S'ils ne sont pas numériques, ces identifiants peuvent en outre être utilisés dans les recherches ou lors des scans pour les entrées-sorties.
 
