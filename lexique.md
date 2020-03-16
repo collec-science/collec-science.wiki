@@ -10,6 +10,8 @@ test
 
 **échantillon vidé de tout contenu** : statut d'un échantillon. Échantillon dont on a utilisé la totalité. Par exemple une carotte d'un mètre, 10 prélèvements de 10 cm, il ne reste plus rien de l'échantillon.
 
+**étiquette** : 
+
 **famille de containers** : grande catégorie de containers, pour faciliter la recherche (salle, site, caisse, bidon...).
 
 **latitude et longitude d'un container** : pour un local, un bâtiment, un site, etc., coordonnées WGS84 sous forme décimale.
