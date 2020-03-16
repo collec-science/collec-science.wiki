@@ -1,5 +1,5 @@
 **base de données** et **UID d'origine** : en saisie d'un échantillon, si celui-ci a été créé dans une autre base de données, il est possible d'indiquer le code de la base de données initiale suivi de l'identifiant attribué. Ce code sera alors utilisé lors des recherches, ce qui permet de conserver les étiquettes apposées initialement.
-test
+
 **collection** : une collection est un ensemble cohérent d'échantillons se rapportant à un sujet particulier. Les droits d'accès aux échantillons sont gérés par collection. Il est également possible de leur rattacher des lieux de prélèvement.
 
 **condition de stockage** : caractéristiques principales du mode de conservation (froid, atmosphère contrôlée, lyophilisation, etc.). Peut également être utilisé pour décrire le traitement préalable de l'échantillon en vue de sa conservation.
@@ -10,7 +10,7 @@ test
 
 **échantillon vidé de tout contenu** : statut d'un échantillon. Échantillon dont on a utilisé la totalité. Par exemple une carotte d'un mètre, 10 prélèvements de 10 cm, il ne reste plus rien de l'échantillon.
 
-**étiquette** : 
+**étiquette** : les étiquettes peuvent être associées à des containers ou à des échantillons. Elles contiennent deux parties : un QRcode contenant des valeurs susceptibles d'être lues automatiquement et un contenu libre. Le QRcode général contient au minimum le uid et le db. Le QRcode particulier contient uniquement un numéro. Pour activer le cas particulier, il faut cliquer sur "Etiquette ne comprenant qu'un identifiant métier"
 
 **famille de containers** : grande catégorie de containers, pour faciliter la recherche (salle, site, caisse, bidon...).
 
